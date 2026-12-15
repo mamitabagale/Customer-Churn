@@ -1,0 +1,20 @@
+{
+  "best_model": "logistic_regression",
+  "models": {
+    "logistic_regression": {
+      "roc_auc": 0.8263,
+      "pr_auc": 0.6331,
+      "f1_score": 0.5898
+    },
+    "random_forest": {
+      "roc_auc": 0.8026,
+      "pr_auc": 0.5691,
+      "f1_score": 0.5779
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.8169,
+      "pr_auc": 0.6099,
+      "f1_score": 0.486
+    }
+  }
+}

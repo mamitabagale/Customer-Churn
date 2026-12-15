@@ -1,0 +1,15 @@
+feature,importance
+cat__contract_type_Two Year,1.0121529838711685
+cat__contract_type_Month-to-Month,0.8305636005250375
+num__tenure_months,0.5423635612747904
+num__support_tickets_90d,0.48359562531331357
+num__days_since_last_login,0.47270581114782617
+num__usage_trend_pct,0.40336667188551384
+num__late_payments_12m,0.3696003446926559
+cat__contract_type_One Year,0.3222889580364127
+num__autopay_enabled,0.18863442952266496
+num__tx_count_90d,0.18743158321496217
+num__total_spend,0.04473055308257098
+num__ticket_intensity,0.006177851648363669
+num__spend_per_tx,0.006152856966673697
+num__monthly_spend,0.002021437997536352
